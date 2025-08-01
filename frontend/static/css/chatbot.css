@@ -1,0 +1,87 @@
+
+/* Estilo moderno para la ventana emergente */
+#chatbot-container {
+    position: fixed;
+    bottom: 170px; /* Sube el chatbot 20 píxeles más */
+    right: 20px;
+    width: 400px; /* Cambiado de 350px a 400px */
+    height: 500px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    display: none;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+/* Estilo para el encabezado del chatbot */
+#chatbot-header {
+    background: #28a745;
+    color: white;
+    padding: 15px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Estilo para los mensajes del chat */
+#chatbot-messages {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    background: #f9f9f9;
+}
+
+/* Estilo para el área de entrada de texto */
+#chatbot-input {
+    display: flex;
+    padding: 10px;
+    background: #ffffff;
+    border-top: 1px solid #ddd;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+#user-message {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+#send-button {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#send-button:hover {
+    background: #1e7933;
+}
+
+/* Estilo para el ícono del chatbot */
+#chatbot-button {
+    position: fixed;
+    bottom: 120px;
+    right: 20px;
+    background: #28a745;
+    color: white;
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+#chatbot-button:hover {
+    background: #1c7230;
+}
